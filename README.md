@@ -1,8 +1,8 @@
 # Hey, I'm Hritik 👋
 
-A **Product & Growth** builder with 3 years at [Housing.com](https://housing.com) — shipping marketplace features that move supply, retention, and conversion. IIT Kharagpur grad. Now building AI-native products nights & weekends (and occasionally during standups, but let's keep that between us).
+A **Product & Growth** builder with 3 years at [Housing.com](https://housing.com) — shipping marketplace features that move supply, retention, and conversion. IIT Kharagpur grad. Now building AI-native products nights & weekends.
 
-When not shipping — you'll find me chasing ⛰️ mountains or nursing a ☕ perfectly brewed cup of coffee.
+Very frequently, you'll find me chasing ⛰️ mountains or nursing a ☕ perfectly brewed cup of coffee.
 
 ---
 
@@ -32,7 +32,8 @@ When not shipping — you'll find me chasing ⛰️ mountains or nursing a ☕ p
 
 ### WIP
 
-- 🏋️ **[MrTracker](https://mrtracker-ios.vercel.app/dashboard)** — Ambient life logging via Siri. Dictate workouts and food by voice — Claude parses everything in batch. Zero-friction, invite-only. Built with Next.js + Supabase + Claude Sonnet.
+-  **[MrTracker](https://mrtracker-ios.vercel.app/dashboard)** — Ambient life logging | Currently invite-only.
+
 
 ---
 
